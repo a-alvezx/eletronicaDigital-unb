@@ -1,0 +1,9 @@
+v 4
+file . "tb_ula_exp08.vhd" "1a996fdfa2c97d3d6797aefc7496442290bfdaaa" "20261202113424.893":
+  entity tb_ula_exp08 at 1( 0) + 0 on 25;
+  architecture sim of tb_ula_exp08 at 8( 113) + 0 on 26;
+file . "ula_exp08.vhd" "0135bd8aa00b130981ba23a422a8e39cca716e60" "20261202113419.372":
+  entity ula at 1( 0) + 0 on 21;
+  architecture comportamento_ula of ula at 16( 348) + 0 on 22;
+  entity ula_exp08 at 56( 1378) + 0 on 23;
+  architecture comportamento of ula_exp08 at 80( 1915) + 0 on 24;
