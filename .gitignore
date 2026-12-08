@@ -1,10 +1,8 @@
-# Arquivos de log e journal do Vivado
+# --- Xilinx Vivado ---
 *.jou
 *.log
 *.str
 *.dmp
-
-# Diretórios de compilação, cache e simulação
 .Xil/
 *.cache/
 *.hw/
@@ -12,12 +10,35 @@
 *.runs/
 *.sim/
 *.dir/
-
-# Arquivos de debug e banco de dados de compilação
 *.pb
 *.wdb
 *.hbs
 
-# Arquivos de sistema operacional
+# --- Intel Quartus Prime ---
+db/
+incremental_db/
+output_files/
+simulation/
+*.rpt
+*.done
+*.summary
+*.smsg
+*.pin
+*.sof
+*.pof
+*.jdi
+*.qws
+
+# --- ModelSim e GHDL ---
+work/
+transcript
+*.cr.mti
+*.mpf
+*.wlf
+*.vcd
+*.cf
+*.bak
+
+# --- Sistema Operacional ---
 Thumbs.db
 .DS_Store
